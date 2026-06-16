@@ -42,7 +42,7 @@ export function GooglePlayButton({ className = "" }: Props) {
   return (
     <Link
       href="/download"
-      className={`group relative inline-flex items-center gap-3 overflow-hidden rounded-2xl bg-ink px-5 py-3.5 text-white shadow-float transition-all hover:-translate-y-0.5 ${className}`}
+      className={`group relative inline-flex items-center gap-3 overflow-hidden rounded-2xl bg-ink px-5 py-3.5 text-white shadow-float transition-all duration-200 ease-out hover:-translate-y-0.5 hover:shadow-[0_26px_70px_-22px_rgba(21,23,28,0.55)] active:translate-y-0 active:scale-[0.98] ${className}`}
     >
       {/* subtle top shine */}
       <span

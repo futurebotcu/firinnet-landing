@@ -14,12 +14,12 @@ export function PhoneMockup() {
         aria-hidden="true"
       />
       <div
-        className="absolute -right-6 top-10 -z-10 h-40 w-40 rounded-full bg-accent/25 blur-3xl"
+        className="animate-glow absolute -right-6 top-10 -z-10 h-40 w-40 rounded-full bg-accent/25 blur-3xl"
         aria-hidden="true"
       />
 
       {/* device */}
-      <div className="relative rounded-[2.85rem] bg-gradient-to-b from-[#2a2d35] to-ink p-[3px] shadow-float">
+      <div className="animate-float relative rounded-[2.85rem] bg-gradient-to-b from-[#2a2d35] to-ink p-[3px] shadow-float will-change-transform">
         <div className="rounded-[2.7rem] border border-black/40 bg-ink p-2.5">
           <div className="overflow-hidden rounded-[2.25rem] bg-cream">
             {/* notch */}
@@ -89,7 +89,7 @@ export function PhoneMockup() {
       </div>
 
       {/* floating accent card — connections */}
-      <div className="absolute -left-8 top-20 hidden rounded-2xl border border-line bg-white/95 p-3 shadow-float backdrop-blur sm:flex sm:items-center sm:gap-2.5">
+      <div className="animate-float-slow absolute -left-8 top-20 hidden rounded-2xl border border-white/60 bg-white/75 p-3 shadow-float ring-1 ring-line/60 backdrop-blur-md will-change-transform sm:flex sm:items-center sm:gap-2.5">
         <span className="grid h-9 w-9 place-items-center rounded-xl bg-accent-tint text-accent-deep">
           <NetworkIcon className="h-5 w-5" />
         </span>
@@ -100,7 +100,7 @@ export function PhoneMockup() {
       </div>
 
       {/* floating accent card — offer */}
-      <div className="absolute -right-6 bottom-16 hidden rounded-2xl border border-line bg-white/95 p-3 shadow-float backdrop-blur sm:flex sm:items-center sm:gap-2.5">
+      <div className="animate-float absolute -right-6 bottom-16 hidden rounded-2xl border border-white/60 bg-white/75 p-3 shadow-float ring-1 ring-line/60 backdrop-blur-md will-change-transform [animation-delay:1.5s] sm:flex sm:items-center sm:gap-2.5">
         <span className="grid h-9 w-9 place-items-center rounded-xl bg-ink text-accent">
           <MarketIcon className="h-5 w-5" />
         </span>

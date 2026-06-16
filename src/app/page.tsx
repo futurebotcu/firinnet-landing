@@ -86,7 +86,7 @@ export default function Home() {
 
         <div className="container-page relative grid items-center gap-12 py-16 md:grid-cols-2 md:gap-10 md:py-24 lg:py-28">
           <div className="max-w-xl">
-            <span className="inline-flex items-center gap-2 rounded-full border border-line-strong bg-white/80 px-3.5 py-1.5 text-xs font-semibold text-ink-soft shadow-soft backdrop-blur">
+            <span className="animate-fade-up inline-flex items-center gap-2 rounded-full border border-line-strong bg-white/80 px-3.5 py-1.5 text-xs font-semibold text-ink-soft shadow-soft backdrop-blur">
               <span className="relative flex h-2 w-2">
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent-strong/60" />
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-accent-strong" />
@@ -94,7 +94,7 @@ export default function Home() {
               Fırıncılığın dijital ağı
             </span>
 
-            <h1 className="mt-6 text-[2.75rem] font-bold leading-[1.05] tracking-tight text-ink sm:text-6xl">
+            <h1 className="animate-fade-up mt-6 text-[2.75rem] font-bold leading-[1.05] tracking-tight text-ink [animation-delay:80ms] sm:text-6xl">
               Fırıncıların
               <br />
               <span className="relative inline-block">
@@ -106,15 +106,15 @@ export default function Home() {
               </span>
             </h1>
 
-            <p className="mt-6 text-lg leading-relaxed text-ink-soft">
+            <p className="animate-fade-up mt-6 text-lg leading-relaxed text-ink-soft [animation-delay:160ms]">
               FırınNet; fırıncıları, bayileri, tedarikçileri ve sektör
               profesyonellerini tek bir dijital ağda buluşturan modern mobil
               platformdur.
             </p>
 
-            <StoreButtons className="mt-8" />
+            <StoreButtons className="animate-fade-up mt-8 [animation-delay:240ms]" />
 
-            <div className="mt-8 flex items-center gap-4">
+            <div className="animate-fade-up mt-8 flex items-center gap-4 [animation-delay:320ms]">
               <div className="flex -space-x-2.5">
                 {[
                   "from-accent to-accent-strong",
@@ -136,7 +136,7 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="md:justify-self-end">
+          <div className="animate-fade-up md:justify-self-end [animation-delay:200ms]">
             <PhoneMockup />
           </div>
         </div>
@@ -209,9 +209,17 @@ export default function Home() {
       {/* ===== Audience ===== */}
       <section
         id="kimler-icin"
-        className="scroll-mt-24 bg-white py-20 lg:py-28"
+        className="relative scroll-mt-24 overflow-hidden bg-gradient-to-b from-white via-white to-cream py-20 lg:py-28"
       >
-        <div className="container-page">
+        <div
+          className="bg-dot-grid pointer-events-none absolute right-0 top-0 h-80 w-1/2 opacity-60 [mask-image:radial-gradient(70%_70%_at_100%_0%,black,transparent)]"
+          aria-hidden="true"
+        />
+        <div
+          className="pointer-events-none absolute -right-24 bottom-0 h-72 w-72 rounded-full bg-accent/10 blur-3xl"
+          aria-hidden="true"
+        />
+        <div className="container-page relative">
           <div className="max-w-2xl">
             <span className="text-sm font-semibold uppercase tracking-widest text-accent-deep">
               Kimler için
@@ -229,9 +237,14 @@ export default function Home() {
             {audiences.map((audience) => (
               <article
                 key={audience.title}
-                className="group flex gap-4 rounded-card border border-line bg-cream/50 p-6 transition-all duration-300 hover:border-accent/40 hover:bg-white hover:shadow-card"
+                className="group relative flex gap-4 overflow-hidden rounded-card border border-line bg-white/70 p-6 shadow-soft backdrop-blur-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-accent/40 hover:bg-white hover:shadow-card"
               >
-                <span className="mt-0.5 grid h-10 w-10 shrink-0 place-items-center rounded-2xl bg-accent text-ink shadow-soft ring-1 ring-accent-strong/20">
+                {/* left accent bar reveals on hover */}
+                <span
+                  className="absolute inset-y-0 left-0 w-1 origin-top scale-y-0 bg-gradient-to-b from-accent to-accent-strong transition-transform duration-300 group-hover:scale-y-100"
+                  aria-hidden="true"
+                />
+                <span className="mt-0.5 grid h-10 w-10 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-accent to-accent-strong text-ink shadow-soft ring-1 ring-accent-strong/25 transition-transform duration-300 group-hover:scale-105">
                   <CheckIcon className="h-5 w-5" />
                 </span>
                 <div>
