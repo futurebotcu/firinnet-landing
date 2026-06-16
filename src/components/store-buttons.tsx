@@ -42,11 +42,16 @@ export function GooglePlayButton({ className = "" }: Props) {
   return (
     <Link
       href="/download"
-      className={`group inline-flex items-center gap-3 rounded-2xl bg-ink px-5 py-3 text-white shadow-sm transition-all hover:-translate-y-0.5 hover:bg-black hover:shadow-md ${className}`}
+      className={`group relative inline-flex items-center gap-3 overflow-hidden rounded-2xl bg-ink px-5 py-3.5 text-white shadow-float transition-all hover:-translate-y-0.5 ${className}`}
     >
+      {/* subtle top shine */}
+      <span
+        className="pointer-events-none absolute inset-x-0 top-0 h-1/2 bg-gradient-to-b from-white/10 to-transparent"
+        aria-hidden="true"
+      />
       <GooglePlayIcon className="h-7 w-7 shrink-0" />
-      <span className="flex flex-col text-left leading-tight">
-        <span className="text-[0.65rem] font-medium tracking-wide text-white/70">
+      <span className="relative flex flex-col text-left leading-tight">
+        <span className="text-[0.65rem] font-medium tracking-wide text-white/65">
           ŞİMDİ İNDİR
         </span>
         <span className="text-base font-semibold">Google Play</span>
@@ -58,12 +63,12 @@ export function GooglePlayButton({ className = "" }: Props) {
 export function AppStoreButton({ className = "" }: Props) {
   return (
     <span
-      className={`inline-flex cursor-default items-center gap-3 rounded-2xl border border-line bg-white px-5 py-3 text-ink-soft ${className}`}
+      className={`inline-flex cursor-default items-center gap-3 rounded-2xl border border-line-strong bg-white px-5 py-3.5 shadow-soft ${className}`}
       aria-disabled="true"
     >
-      <AppleIcon className="h-7 w-7 shrink-0 text-ink-soft" />
+      <AppleIcon className="h-7 w-7 shrink-0 text-ink" />
       <span className="flex flex-col text-left leading-tight">
-        <span className="text-[0.65rem] font-medium tracking-wide text-ink-soft/70">
+        <span className="text-[0.65rem] font-medium tracking-wide text-ink-faint">
           YAKINDA
         </span>
         <span className="text-base font-semibold text-ink">App Store</span>
