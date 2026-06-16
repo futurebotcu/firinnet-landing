@@ -157,7 +157,10 @@ export default function Home() {
       </section>
 
       {/* ===== Features ===== */}
-      <section id="ozellikler" className="bg-cream py-20 lg:py-28">
+      <section
+        id="ozellikler"
+        className="scroll-mt-24 bg-cream py-20 lg:py-28"
+      >
         <div className="container-page">
           <div className="max-w-2xl">
             <span className="text-sm font-semibold uppercase tracking-widest text-accent-deep">
@@ -204,7 +207,10 @@ export default function Home() {
       </section>
 
       {/* ===== Audience ===== */}
-      <section id="kimler-icin" className="bg-white py-20 lg:py-28">
+      <section
+        id="kimler-icin"
+        className="scroll-mt-24 bg-white py-20 lg:py-28"
+      >
         <div className="container-page">
           <div className="max-w-2xl">
             <span className="text-sm font-semibold uppercase tracking-widest text-accent-deep">
@@ -283,9 +289,9 @@ export default function Home() {
       </section>
 
       {/* ===== Final CTA ===== */}
-      <section id="indir" className="bg-white py-20 lg:py-28">
+      <section id="indir" className="scroll-mt-24 bg-white py-20 lg:py-28">
         <div className="container-page">
-          <div className="relative overflow-hidden rounded-[2.25rem] bg-gradient-to-br from-ink via-[#1c1f27] to-ink px-6 py-16 text-center shadow-float sm:px-12 lg:py-20">
+          <div className="relative overflow-hidden rounded-[2.25rem] bg-gradient-to-br from-ink via-[#1c1f27] to-ink px-6 py-20 text-center shadow-float sm:px-12 sm:py-24 lg:py-28">
             <div
               className="bg-dot-grid pointer-events-none absolute inset-0 opacity-[0.15] [mask-image:radial-gradient(60%_60%_at_50%_50%,black,transparent)]"
               aria-hidden="true"
@@ -301,7 +307,7 @@ export default function Home() {
             <span className="relative inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3.5 py-1.5 text-xs font-semibold text-white/80 backdrop-blur">
               Hemen başla
             </span>
-            <h2 className="relative mx-auto mt-5 max-w-2xl text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-[2.75rem] lg:leading-tight">
+            <h2 className="relative mx-auto mt-6 max-w-2xl text-3xl font-bold leading-tight tracking-tight text-white sm:text-4xl sm:leading-tight lg:text-[2.625rem]">
               Sektöründeki insanlarla aynı ağda buluş.
             </h2>
             <p className="relative mx-auto mt-4 max-w-lg text-lg leading-relaxed text-white/70">
