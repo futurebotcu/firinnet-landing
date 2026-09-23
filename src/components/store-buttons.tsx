@@ -38,10 +38,15 @@ type Props = {
   className?: string;
 };
 
+export const GOOGLE_PLAY_URL =
+  "https://play.google.com/store/apps/details?id=com.firinnet.firin_defter";
+
 export function GooglePlayButton({ className = "" }: Props) {
   return (
     <Link
-      href="/download"
+      href={GOOGLE_PLAY_URL}
+      target="_blank"
+      rel="noopener noreferrer"
       className={`group relative inline-flex items-center gap-3 overflow-hidden rounded-2xl bg-ink px-5 py-3.5 text-white shadow-float transition-all duration-200 ease-out hover:-translate-y-0.5 hover:shadow-[0_26px_70px_-22px_rgba(21,23,28,0.55)] active:translate-y-0 active:scale-[0.98] ${className}`}
     >
       {/* subtle top shine */}

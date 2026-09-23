@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Logo } from "@/components/logo";
+import { GOOGLE_PLAY_URL } from "@/components/store-buttons";
 
 const navLinks = [
   { href: "/#ozellikler", label: "Özellikler" },
@@ -26,7 +27,9 @@ export function SiteHeader() {
         </nav>
 
         <Link
-          href="/download"
+          href={GOOGLE_PLAY_URL}
+          target="_blank"
+          rel="noopener noreferrer"
           className="group inline-flex items-center gap-2 rounded-full bg-ink px-4 py-2 text-sm font-semibold text-white shadow-soft transition-all duration-200 ease-out hover:-translate-y-0.5 hover:shadow-card active:translate-y-0 active:scale-[0.97] sm:px-5"
         >
           <svg
