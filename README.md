@@ -1,36 +1,66 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# FırınNet Landing
 
-## Getting Started
+**Marketing and policy website for the FırınNet mobile app.**
+**FırınNet mobil uygulamasının tanıtım ve politika web sitesi.**
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Project Overview / Proje Hakkında
+
+**EN** — A small Next.js website that introduces [FırınNet](https://github.com/futurebotcu/F-r-nNet), links to the Google Play listing and hosts the pages app stores require: privacy policy, terms of use, account deletion and contact.
+
+**TR** — [FırınNet](https://github.com/futurebotcu/F-r-nNet) uygulamasını tanıtan, Google Play sayfasına yönlendiren ve mağazaların istediği sayfaları (gizlilik politikası, kullanım koşulları, hesap silme, iletişim) barındıran küçük bir Next.js web sitesi.
+
+## Problem & Purpose / Problem ve Amaç
+
+**EN** — A mobile product needs a credible web presence and stable public URLs for store compliance. This site provides both in a lightweight, statically renderable form.
+
+**TR** — Bir mobil ürünün güven veren bir web yüzüne ve mağaza uyumluluğu için kalıcı public adreslere ihtiyacı vardır. Bu site ikisini de hafif ve statik üretilebilir bir yapıda sağlar.
+
+## Key Features / Temel Özellikler
+
+| EN | TR |
+|---|---|
+| Landing page with phone mockup and motion | Telefon maketi ve animasyonlu tanıtım sayfası |
+| Store buttons linking to the live Google Play listing | Google Play sayfasına bağlanan mağaza butonları |
+| Privacy, terms, account deletion, contact and download pages | Gizlilik, koşullar, hesap silme, iletişim ve indirme sayfaları |
+| Shared header, footer and page shell components | Ortak başlık, alt bilgi ve sayfa iskeleti bileşenleri |
+
+## Technology Stack / Teknoloji Altyapısı
+
+Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS 4 · ESLint
+
+## Architecture / Mimari
+
+```
+src/app/            # routes: /, /download, /privacy, /terms, /delete-account, /contact
+src/components/     # site-header, site-footer, page-shell, phone-mockup, store-buttons, logo, icons
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Testing / Testler
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+**EN** — No automated tests yet; quality checks are `npm run lint` and a production build.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+**TR** — Henüz otomatik test yok; kalite kontrolü `npm run lint` ve production derlemesiyle yapılır.
 
-## Learn More
+## Current Status / Mevcut Durum
 
-To learn more about Next.js, take a look at the following resources:
+**EN** — Complete for its scope; maintained alongside the FırınNet app.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+**TR** — Kapsamı açısından tamamlandı; FırınNet uygulamasıyla birlikte güncelleniyor.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Installation / Kurulum
 
-## Deploy on Vercel
+```bash
+npm install
+npm run dev      # http://localhost:3000
+npm run build
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Development Approach / Geliştirme Yaklaşımı
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built by Fatih Kartal with AI-assisted engineering workflows. / Fatih Kartal tarafından yapay zekâ destekli geliştirme süreçleriyle geliştirildi.
+
+## License / Lisans
+
+No open-source license is granted; all rights reserved. / Açık kaynak lisansı verilmemiştir; tüm hakları saklıdır.
